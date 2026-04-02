@@ -6,125 +6,154 @@
 <title>GTM Flow — New Health Supplement Launch</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --p1:#534AB7;--p1l:#EEEDFE;--p1m:#AFA9EC;--p1d:#26215C;
-    --p2:#0F6E56;--p2l:#E1F5EE;--p2m:#5DCAA5;--p2d:#04342C;
-    --p3:#854F0B;--p3l:#FAEEDA;--p3m:#EF9F27;--p3d:#412402;
-    --p4:#993C1D;--p4l:#FAECE7;--p4m:#F0997B;--p4d:#4A1B0C;
-    --bg:#F8F7F4;--text:#1a1a18;--muted:#6b6b67;--border:rgba(0,0,0,0.09);
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;padding-bottom:80px;}
+:root{
+  --p1:#534AB7;--p1l:#EEEDFE;--p1m:#AFA9EC;--p1d:#26215C;
+  --p2:#0F6E56;--p2l:#E1F5EE;--p2m:#5DCAA5;--p2d:#04342C;
+  --p3:#854F0B;--p3l:#FAEEDA;--p3m:#EF9F27;--p3d:#412402;
+  --p4:#993C1D;--p4l:#FAECE7;--p4m:#F0997B;--p4d:#4A1B0C;
+  --bg:#F8F7F4;--text:#1a1a18;--muted:#6b6b67;--border:rgba(0,0,0,0.09);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;padding-bottom:80px;}
 
-  /* HEADER */
-  .hdr{background:#fff;border-bottom:1px solid var(--border);padding:22px 40px 18px;position:sticky;top:0;z-index:100;}
-  .hdr-inner{max-width:920px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
-  .hdr-title{font-family:'Syne',sans-serif;font-size:19px;font-weight:700;letter-spacing:-.02em;}
-  .hdr-sub{font-size:11px;color:var(--muted);margin-top:2px;}
-  .pills{display:flex;gap:6px;flex-wrap:wrap;}
-  .pill{font-size:11px;font-weight:600;padding:4px 10px;border-radius:99px;cursor:pointer;border:none;transition:opacity .15s;}
-  .pill:hover{opacity:.8;}
-  .pp1{background:var(--p1l);color:var(--p1d);}
-  .pp2{background:var(--p2l);color:var(--p2d);}
-  .pp3{background:var(--p3l);color:var(--p3d);}
-  .pp4{background:var(--p4l);color:var(--p4d);}
+.hdr{background:#fff;border-bottom:1px solid var(--border);padding:20px 40px 16px;position:sticky;top:0;z-index:100;}
+.hdr-inner{max-width:920px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.hdr-title{font-family:'Syne',sans-serif;font-size:19px;font-weight:700;letter-spacing:-.02em;}
+.hdr-sub{font-size:11px;color:var(--muted);margin-top:2px;}
+.pills{display:flex;gap:6px;flex-wrap:wrap;}
+.pill{font-size:11px;font-weight:600;padding:4px 10px;border-radius:99px;cursor:pointer;border:none;transition:opacity .15s;}
+.pill:hover{opacity:.8;}
+.pp1{background:var(--p1l);color:var(--p1d);}
+.pp2{background:var(--p2l);color:var(--p2d);}
+.pp3{background:var(--p3l);color:var(--p3d);}
+.pp4{background:var(--p4l);color:var(--p4d);}
 
-  /* MAIN */
-  .main{max-width:920px;margin:0 auto;padding:28px 40px 0;}
+.main{max-width:920px;margin:0 auto;padding:28px 40px 0;}
 
-  /* LEGEND */
-  .legend{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:20px;padding-bottom:14px;border-bottom:0.5px solid var(--border);}
-  .leg{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--muted);}
-  .leg-dot{width:8px;height:8px;border-radius:50%;}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:20px;padding-bottom:14px;border-bottom:0.5px solid var(--border);}
+.leg{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--muted);}
+.leg-dot{width:8px;height:8px;border-radius:50%;}
 
-  /* PHASE */
-  .phase-block{margin-bottom:28px;}
-  .phase-hdr{display:flex;align-items:center;gap:10px;margin-bottom:12px;}
-  .phase-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;}
-  .phase-name{font-family:'Syne',sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;}
-  .phase-count{font-size:11px;color:var(--muted);}
-  .phase-line{flex:1;height:1px;background:var(--border);}
+.phase-block{margin-bottom:28px;}
+.phase-hdr{display:flex;align-items:center;gap:10px;margin-bottom:12px;}
+.phase-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;}
+.phase-name{font-family:'Syne',sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;}
+.phase-count{font-size:11px;color:var(--muted);}
+.phase-line{flex:1;height:1px;background:var(--border);}
 
-  /* STEP CARD */
-  .step{background:#fff;border-radius:14px;border:1px solid var(--border);margin-bottom:8px;overflow:hidden;transition:box-shadow .15s,border-color .15s;}
-  .step:hover{border-color:rgba(0,0,0,.18);box-shadow:0 2px 12px rgba(0,0,0,.05);}
-  .step-head{display:flex;align-items:flex-start;gap:12px;padding:14px 16px 12px;cursor:pointer;user-select:none;}
-  .step-num{width:26px;height:26px;border-radius:50%;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
-  .step-meta{flex:1;min-width:0;}
-  .step-title{font-size:14px;font-weight:600;line-height:1.3;color:var(--text);}
-  .step-sub{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.4;}
-  .step-right{display:flex;align-items:flex-start;gap:6px;flex-shrink:0;}
-  .step-tag{font-size:10px;font-weight:600;padding:3px 8px;border-radius:99px;white-space:nowrap;}
-  .chevron{width:16px;height:16px;flex-shrink:0;margin-top:4px;color:var(--muted);transition:transform .2s;}
-  .step.open .chevron{transform:rotate(180deg);}
-  .badge{font-size:9px;font-weight:700;padding:2px 6px;border-radius:99px;margin-left:6px;vertical-align:middle;text-transform:uppercase;letter-spacing:.03em;}
-  .b-new{background:#E1F5EE;color:#0F6E56;}
-  .b-up{background:#FAEEDA;color:#854F0B;}
+.step{background:#fff;border-radius:14px;border:1px solid var(--border);margin-bottom:8px;overflow:hidden;transition:box-shadow .15s,border-color .15s;}
+.step:hover{border-color:rgba(0,0,0,.18);box-shadow:0 2px 12px rgba(0,0,0,.05);}
+.step-head{display:flex;align-items:flex-start;gap:12px;padding:14px 16px 12px;cursor:pointer;user-select:none;}
+.step-num{width:26px;height:26px;border-radius:50%;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.step-meta{flex:1;min-width:0;}
+.step-title{font-size:14px;font-weight:600;line-height:1.3;color:var(--text);}
+.step-sub{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.4;}
+.step-right{display:flex;align-items:flex-start;gap:6px;flex-shrink:0;}
+.step-tag{font-size:10px;font-weight:600;padding:3px 8px;border-radius:99px;white-space:nowrap;}
+.chevron{width:16px;height:16px;flex-shrink:0;margin-top:4px;color:var(--muted);transition:transform .2s;}
+.step.open .chevron{transform:rotate(180deg);}
+.badge{font-size:9px;font-weight:700;padding:2px 6px;border-radius:99px;margin-left:6px;vertical-align:middle;text-transform:uppercase;letter-spacing:.03em;}
+.b-new{background:#E1F5EE;color:#0F6E56;}
+.b-up{background:#FAEEDA;color:#854F0B;}
 
-  /* DETAIL */
-  .step-detail{display:none;border-top:1px solid var(--border);}
-  .step.open .step-detail{display:block;}
-  .detail-inner{padding:16px 18px 16px 56px;}
-  .sec{margin-bottom:14px;}
-  .sec:last-child{margin-bottom:0;}
-  .sec-label{font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;}
-  .sec-body{font-size:12px;line-height:1.65;color:var(--text);}
-  .sec-body ul{padding-left:14px;}
-  .sec-body li{margin-bottom:3px;}
-  .out-pills{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;}
-  .out-pill{font-size:11px;font-weight:500;padding:3px 10px;border-radius:99px;}
-  .dec{margin-top:10px;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.55;border-left:3px solid;}
+.step-detail{display:none;border-top:1px solid var(--border);}
+.step.open .step-detail{display:block;}
+.detail-inner{padding:16px 18px 16px 56px;}
+.sec{margin-bottom:14px;}
+.sec:last-child{margin-bottom:0;}
+.sec-label{font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;}
+.sec-body{font-size:12px;line-height:1.65;color:var(--text);}
+.sec-body ul{padding-left:14px;}
+.sec-body li{margin-bottom:3px;}
+.dec{margin-top:10px;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.55;border-left:3px solid;}
 
-  /* PROMPT BOX */
-  .prompt-wrap{margin-top:14px;}
-  .prompt-toggle{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;font-size:12px;font-weight:600;padding:8px 12px;border-radius:8px;border:1px dashed var(--border);background:transparent;width:100%;text-align:left;transition:background .15s;}
-  .prompt-toggle:hover{background:var(--bg);}
-  .prompt-icon{width:14px;height:14px;flex-shrink:0;transition:transform .2s;}
-  .prompt-box{display:none;margin-top:8px;border-radius:10px;border:1px solid var(--border);overflow:hidden;}
-  .prompt-header{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--border);}
-  .prompt-header-title{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);}
-  .copy-btn{font-size:11px;font-weight:600;padding:5px 12px;border-radius:6px;border:1px solid var(--border);background:#fff;cursor:pointer;color:var(--text);transition:background .15s;}
-  .copy-btn:hover{background:#f0f0ec;}
-  .copy-btn.copied{background:#E1F5EE;color:#0F6E56;border-color:#5DCAA5;}
-  .prompt-content{padding:14px;font-family:'Courier New',monospace;font-size:11px;line-height:1.7;color:var(--text);background:#fff;white-space:pre-wrap;word-break:break-word;max-height:400px;overflow-y:auto;}
+/* OUTPUT PILLS — clickable links */
+.flow-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;align-items:flex-start;}
+.flow-group{display:flex;flex-direction:column;gap:4px;}
+.flow-group-label{font-size:9px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);}
 
-  /* ARROW */
-  .arrow{text-align:center;font-size:20px;color:var(--muted);padding:2px 0 10px;opacity:.35;}
+.out-pill{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:11px;font-weight:500;padding:4px 10px;
+  border-radius:99px;text-decoration:none;
+  transition:opacity .15s,transform .1s;
+  cursor:default;
+}
+.out-pill.linkable{
+  cursor:pointer;
+  text-decoration:none;
+}
+.out-pill.linkable:hover{opacity:.8;transform:translateY(-1px);}
+.out-pill .pill-arrow{font-size:10px;opacity:.7;}
 
-  /* PHASE COLORS */
-  .ph1 .step{border-left:3px solid var(--p1m);}
-  .ph1 .step-num{background:var(--p1);color:#fff;}
-  .ph1 .step-tag{background:var(--p1l);color:var(--p1d);}
-  .ph1 .out-pill{background:var(--p1l);color:var(--p1d);}
-  .ph1 .dec{background:var(--p1l);border-color:var(--p1);color:var(--p1d);}
-  .ph1 .prompt-toggle{color:var(--p1);}
+/* FEED-FROM pills — where input comes from */
+.feed-pill{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:11px;font-weight:500;padding:4px 10px;
+  border-radius:99px;cursor:pointer;text-decoration:none;
+  border:1px dashed;
+  transition:opacity .15s,transform .1s;
+}
+.feed-pill:hover{opacity:.8;transform:translateY(-1px);}
+.feed-pill .pill-arrow{font-size:10px;opacity:.7;}
 
-  .ph2 .step{border-left:3px solid var(--p2m);}
-  .ph2 .step-num{background:var(--p2);color:#fff;}
-  .ph2 .step-tag{background:var(--p2l);color:var(--p2d);}
-  .ph2 .out-pill{background:var(--p2l);color:var(--p2d);}
-  .ph2 .dec{background:var(--p2l);border-color:var(--p2);color:var(--p2d);}
-  .ph2 .prompt-toggle{color:var(--p2);}
+/* PROMPT BOX */
+.prompt-wrap{margin-top:14px;}
+.prompt-toggle{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;font-size:12px;font-weight:600;padding:8px 12px;border-radius:8px;border:1px dashed var(--border);background:transparent;width:100%;text-align:left;transition:background .15s;}
+.prompt-toggle:hover{background:var(--bg);}
+.prompt-icon{width:14px;height:14px;flex-shrink:0;transition:transform .2s;}
+.prompt-box{display:none;margin-top:8px;border-radius:10px;border:1px solid var(--border);overflow:hidden;}
+.prompt-header{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--border);}
+.prompt-header-title{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);}
+.copy-btn{font-size:11px;font-weight:600;padding:5px 12px;border-radius:6px;border:1px solid var(--border);background:#fff;cursor:pointer;color:var(--text);transition:background .15s;}
+.copy-btn:hover{background:#f0f0ec;}
+.copy-btn.copied{background:#E1F5EE;color:#0F6E56;border-color:#5DCAA5;}
+.prompt-content{padding:14px;font-family:'Courier New',monospace;font-size:11px;line-height:1.7;color:var(--text);background:#fff;white-space:pre-wrap;word-break:break-word;max-height:380px;overflow-y:auto;}
 
-  .ph3 .step{border-left:3px solid var(--p3m);}
-  .ph3 .step-num{background:var(--p3);color:#fff;}
-  .ph3 .step-tag{background:var(--p3l);color:var(--p3d);}
-  .ph3 .out-pill{background:var(--p3l);color:var(--p3d);}
-  .ph3 .dec{background:var(--p3l);border-color:var(--p3);color:var(--p3d);}
-  .ph3 .prompt-toggle{color:var(--p3);}
+.arrow{text-align:center;font-size:20px;color:var(--muted);padding:2px 0 10px;opacity:.35;}
 
-  .ph4 .step{border-left:3px solid var(--p4m);}
-  .ph4 .step-num{background:var(--p4);color:#fff;}
-  .ph4 .step-tag{background:var(--p4l);color:var(--p4d);}
-  .ph4 .out-pill{background:var(--p4l);color:var(--p4d);}
-  .ph4 .dec{background:var(--p4l);border-color:var(--p4);color:var(--p4d);}
-  .ph4 .prompt-toggle{color:var(--p4);}
+/* highlight flash when jumped to */
+@keyframes flash{0%{box-shadow:0 0 0 3px rgba(83,74,183,.5);}100%{box-shadow:none;}}
+.flash{animation:flash .9s ease-out;}
 
-  @media(max-width:600px){
-    .hdr{padding:16px 18px;}
-    .main{padding:18px 18px 0;}
-    .detail-inner{padding:14px 14px 14px 14px;}
-  }
+/* PHASE COLORS */
+.ph1 .step{border-left:3px solid var(--p1m);}
+.ph1 .step-num{background:var(--p1);color:#fff;}
+.ph1 .step-tag{background:var(--p1l);color:var(--p1d);}
+.ph1 .dec{background:var(--p1l);border-color:var(--p1);color:var(--p1d);}
+.ph1 .out-pill{background:var(--p1l);color:var(--p1d);}
+.ph1 .feed-pill{background:transparent;border-color:var(--p1m);color:var(--p1);}
+.ph1 .prompt-toggle{color:var(--p1);}
+
+.ph2 .step{border-left:3px solid var(--p2m);}
+.ph2 .step-num{background:var(--p2);color:#fff;}
+.ph2 .step-tag{background:var(--p2l);color:var(--p2d);}
+.ph2 .dec{background:var(--p2l);border-color:var(--p2);color:var(--p2d);}
+.ph2 .out-pill{background:var(--p2l);color:var(--p2d);}
+.ph2 .feed-pill{background:transparent;border-color:var(--p2m);color:var(--p2);}
+.ph2 .prompt-toggle{color:var(--p2);}
+
+.ph3 .step{border-left:3px solid var(--p3m);}
+.ph3 .step-num{background:var(--p3);color:#fff;}
+.ph3 .step-tag{background:var(--p3l);color:var(--p3d);}
+.ph3 .dec{background:var(--p3l);border-color:var(--p3);color:var(--p3d);}
+.ph3 .out-pill{background:var(--p3l);color:var(--p3d);}
+.ph3 .feed-pill{background:transparent;border-color:var(--p3m);color:var(--p3);}
+.ph3 .prompt-toggle{color:var(--p3);}
+
+.ph4 .step{border-left:3px solid var(--p4m);}
+.ph4 .step-num{background:var(--p4);color:#fff;}
+.ph4 .step-tag{background:var(--p4l);color:var(--p4d);}
+.ph4 .dec{background:var(--p4l);border-color:var(--p4);color:var(--p4d);}
+.ph4 .out-pill{background:var(--p4l);color:var(--p4d);}
+.ph4 .feed-pill{background:transparent;border-color:var(--p4m);color:var(--p4);}
+.ph4 .prompt-toggle{color:var(--p4);}
+
+@media(max-width:600px){
+  .hdr{padding:14px 16px;}
+  .main{padding:16px 16px 0;}
+  .detail-inner{padding:12px 12px 12px 12px;}
+}
 </style>
 </head>
 <body>
@@ -133,7 +162,7 @@
   <div class="hdr-inner">
     <div>
       <div class="hdr-title">GTM Flow — New Product Launch</div>
-      <div class="hdr-sub">Health Supplement · Malaysia Market · Meta Ads → WhatsApp · Fully Automated</div>
+      <div class="hdr-sub">Health Supplement · Malaysia · Meta Ads → WhatsApp · Fully Automated</div>
     </div>
     <div class="pills">
       <button class="pill pp1" onclick="jumpTo('ph1')">1 Research</button>
@@ -151,8 +180,14 @@
   <div class="leg"><div class="leg-dot" style="background:#0F6E56"></div>Phase 2 — System build</div>
   <div class="leg"><div class="leg-dot" style="background:#854F0B"></div>Phase 3 — Creative</div>
   <div class="leg"><div class="leg-dot" style="background:#993C1D"></div>Phase 4 — Launch</div>
-  <div class="leg"><span class="badge b-new">New</span> New step</div>
-  <div class="leg"><span class="badge b-up">Up</span> Upgraded step</div>
+  <div class="leg" style="margin-left:8px;">
+    <span style="display:inline-flex;align-items:center;gap:4px;font-size:10px;background:#E1F5EE;color:#0F6E56;padding:2px 7px;border-radius:99px;font-weight:600;">→ Step X</span>
+    <span style="margin-left:4px;">Output goes to this step</span>
+  </div>
+  <div class="leg">
+    <span style="display:inline-flex;align-items:center;gap:4px;font-size:10px;border:1px dashed #AFA9EC;color:#534AB7;padding:2px 7px;border-radius:99px;font-weight:600;">← Step X</span>
+    <span style="margin-left:4px;">Input feeds from this step</span>
+  </div>
 </div>
 
 <!-- ===== PHASE 1 ===== -->
@@ -164,35 +199,37 @@
     <div class="phase-line"></div>
   </div>
 
-  <!-- STEP 1 -->
+  <!-- S1 -->
   <div class="step" id="s1">
     <div class="step-head" onclick="toggle('s1')">
       <div class="step-num">1</div>
       <div class="step-meta">
         <div class="step-title">Market research</div>
-        <div class="step-sub">Map the landscape before building anything</div>
+        <div class="step-sub">Map the landscape — competitors, pricing, gaps</div>
       </div>
-      <div class="step-right">
-        <span class="step-tag">Gemini</span>
-        <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
+      <div class="step-right"><span class="step-tag">Gemini</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
-    <div class="step-detail">
-      <div class="detail-inner">
-        <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Run Gemini prompt below: industry size, top competitors, pricing tiers, sales channels, seasonality in Malaysia</li><li>Screenshot top 5 competitors' ads from Meta Ad Library</li><li>Note which health conditions are most saturated vs underserved</li></ul></div></div>
-        <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Competitor map</span><span class="out-pill">Price benchmark</span><span class="out-pill">Gap analysis</span></div></div>
-        <div class="sec"><div class="sec-label">Then</div><div class="sec-body">Use gap analysis to decide which health condition angle to lead with in Step 2.</div></div>
-        <div class="prompt-wrap">
-          <button class="prompt-toggle" onclick="togglePrompt('p1')">
-            <svg class="prompt-icon" id="pi1" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            View Gemini Prompt — Market Research (B2C)
-          </button>
-          <div class="prompt-box" id="p1">
-            <div class="prompt-header">
-              <span class="prompt-header-title">Gemini Prompt · Step 1 — Market Research</span>
-              <button class="copy-btn" onclick="copyPrompt('p1c', this)">Copy prompt</button>
-            </div>
-            <div class="prompt-content" id="p1c">角色与目标（ROLE & OBJECTIVE）
+    <div class="step-detail"><div class="detail-inner">
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Run Gemini prompt below: industry size, top competitors, pricing tiers, sales channels, seasonality in Malaysia</li>
+        <li>Screenshot top 5 competitors' ads from Meta Ad Library</li>
+        <li>Note which health conditions are most saturated vs underserved</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s2')">Competitor map <span class="pill-arrow">→ Step 2</span></a>
+          <a class="out-pill linkable" onclick="goTo('s2')">Price benchmark <span class="pill-arrow">→ Step 2</span></a>
+          <a class="out-pill linkable" onclick="goTo('s5')">Gap analysis <span class="pill-arrow">→ Step 5</span></a>
+        </div>
+      </div>
+      <div class="prompt-wrap">
+        <button class="prompt-toggle" onclick="togglePrompt('p1')">
+          <svg class="prompt-icon" id="pi1" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          View Gemini Prompt — Market Research B2C
+        </button>
+        <div class="prompt-box" id="p1">
+          <div class="prompt-header"><span class="prompt-header-title">Step 1 — Market Research</span><button class="copy-btn" onclick="copyPrompt('p1c',this)">Copy prompt</button></div>
+          <div class="prompt-content" id="p1c">角色与目标（ROLE & OBJECTIVE）
 
 角色：
 你是一位世界级首席营销官（CMO）兼高级市场研究分析师，兼具麦肯锡级别的分析严谨性、奥美式的创意战略能力，以及行为科学家的心理洞察力。
@@ -205,11 +242,6 @@
 - 产品 / 服务（Product / Service）：[填写产品或服务详情]
 - 客户画像（简述）（Customer Avatar）：[填写理想客户描述]
 - 每月预算（Budget）：[填写，例如：RM5,000]
-
-关键执行指令（CRITICAL INSTRUCTIONS）：
-1. 拒绝废话（No Fluff）— 每一句话都必须有价值。避免使用诸如"利用社交媒体"这类空洞表达，必须说明：用哪个平台、为什么用、具体怎么用。
-2. 以证据为基础（Evidence-Based）— 所有市场判断都需以研究者视角出发。
-3. 严格格式要求（Strict Formatting）— 必须使用以下定义的 4 大阶段、14 个步骤结构。
 
 输出结构（OUTPUT STRUCTURE）— 聚焦以下步骤：
 
@@ -236,41 +268,48 @@
 - 痛点与渴望（想逃离什么 / 想奔向什么）
 
 请现在根据以上输入变量开始生成完整分析。</div>
-          </div>
         </div>
       </div>
-    </div>
+    </div></div>
   </div>
 
-  <!-- STEP 2 -->
+  <!-- S2 -->
   <div class="step" id="s2">
     <div class="step-head" onclick="toggle('s2')">
       <div class="step-num">2</div>
       <div class="step-meta">
         <div class="step-title">Customer avatar</div>
-        <div class="step-sub">Build 3–5 personas, then immediately test if they are real</div>
+        <div class="step-sub">Build 3–5 personas from Gemini output</div>
       </div>
-      <div class="step-right">
-        <span class="step-tag">Gemini</span>
-        <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
+      <div class="step-right"><span class="step-tag">Gemini</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
-    <div class="step-detail">
-      <div class="detail-inner">
-        <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Run Gemini prompt below for each persona: age range, health condition, daily pain, emotional driver, income level, platform habits, language style</li><li>Build a 1-page avatar card per persona in BM</li></ul></div></div>
-        <div class="sec"><div class="sec-label">After prompt</div><div class="sec-body">Once Gemini generates your avatar cards, review and validate them internally against your own product knowledge. No external organic testing needed — proceed directly to Step 3 with the generated avatars.</div></div>
-        <div class="sec" style="margin-top:10px"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">2–3 validated avatars</span><span class="out-pill">Exact BM pain language</span></div></div>
-        <div class="prompt-wrap">
-          <button class="prompt-toggle" onclick="togglePrompt('p2')">
-            <svg class="prompt-icon" id="pi2" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            View Gemini Prompt — Customer Demographic (Simple Avatar)
-          </button>
-          <div class="prompt-box" id="p2">
-            <div class="prompt-header">
-              <span class="prompt-header-title">Gemini Prompt · Step 2 — Customer Avatar</span>
-              <button class="copy-btn" onclick="copyPrompt('p2c', this)">Copy prompt</button>
-            </div>
-            <div class="prompt-content" id="p2c">SEARCH 1
+    <div class="step-detail"><div class="detail-inner">
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s1')"><span class="pill-arrow">Step 1 ←</span> Competitor map</a>
+          <a class="feed-pill" onclick="goTo('s1')"><span class="pill-arrow">Step 1 ←</span> Price benchmark</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Run Gemini prompt below: for each persona define age range, health condition, daily pain, emotional driver, income level, platform habits, BM language style</li>
+        <li>Build a 1-page avatar card per persona</li>
+        <li>Once Gemini generates avatars, review internally and proceed directly to Step 3 — no external testing needed</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s3')">Validated avatars <span class="pill-arrow">→ Step 3</span></a>
+          <a class="out-pill linkable" onclick="goTo('s7a')">BM pain language <span class="pill-arrow">→ Step 7a</span></a>
+          <a class="out-pill linkable" onclick="goTo('s6')">Avatar profiles <span class="pill-arrow">→ Step 6</span></a>
+        </div>
+      </div>
+      <div class="prompt-wrap">
+        <button class="prompt-toggle" onclick="togglePrompt('p2')">
+          <svg class="prompt-icon" id="pi2" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          View Gemini Prompt — Customer Demographic (Simple Avatar)
+        </button>
+        <div class="prompt-box" id="p2">
+          <div class="prompt-header"><span class="prompt-header-title">Step 2 — Customer Avatar</span><button class="copy-btn" onclick="copyPrompt('p2c',this)">Copy prompt</button></div>
+          <div class="prompt-content" id="p2c">SEARCH 1
 
 [细分市场] = [填写，例如：糖尿病 / 血压 / 肾脏]
 [客户画像] = [填写，例如：45 岁以上的男性与女性]
@@ -304,41 +343,47 @@
 - 每一条都必须具体、可画面化、像是客户亲口说出来的
 - 不要使用模糊词（如：提升效率、解决问题）
 - 请用第三人称总结，便于营销团队使用</div>
-          </div>
         </div>
       </div>
-    </div>
+    </div></div>
   </div>
 
-  <!-- STEP 3 -->
+  <!-- S3 -->
   <div class="step" id="s3">
     <div class="step-head" onclick="toggle('s3')">
       <div class="step-num">3</div>
       <div class="step-meta">
         <div class="step-title">PDOCS research</div>
-        <div class="step-sub">Extract the exact words customers use about their pain</div>
+        <div class="step-sub">Deep psychology — pain, desire, objections, beliefs</div>
       </div>
-      <div class="step-right">
-        <span class="step-tag">Gemini</span>
-        <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
+      <div class="step-right"><span class="step-tag">Gemini</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
-    <div class="step-detail">
-      <div class="detail-inner">
-        <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Run PDOCS Gemini prompt below per validated avatar — one avatar at a time for best output quality</li></ul></div></div>
-        <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Pain verbatim bank</span><span class="out-pill">Objection list</span><span class="out-pill">Dream outcome phrases</span></div></div>
-        <div class="sec"><div class="sec-label">Then</div><div class="sec-body">Pain verbatim bank → Step 6 hooks + Step 13 ad copy. Objection list → Step 7b chatbot handling + Steps 9–10 CRM templates.</div></div>
-        <div class="prompt-wrap">
-          <button class="prompt-toggle" onclick="togglePrompt('p3')">
-            <svg class="prompt-icon" id="pi3" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            View Gemini Prompt — PDOCS Deep Psychology Research
-          </button>
-          <div class="prompt-box" id="p3">
-            <div class="prompt-header">
-              <span class="prompt-header-title">Gemini Prompt · Step 3 — PDOCS</span>
-              <button class="copy-btn" onclick="copyPrompt('p3c', this)">Copy prompt</button>
-            </div>
-            <div class="prompt-content" id="p3c">【MASTER PROMPT｜客户深度心理与转化洞察生成器】
+    <div class="step-detail"><div class="detail-inner">
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s2')"><span class="pill-arrow">Step 2 ←</span> Validated avatars</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Run PDOCS Gemini prompt below — one avatar at a time for best output quality</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s6')">Pain verbatim bank <span class="pill-arrow">→ Step 6</span></a>
+          <a class="out-pill linkable" onclick="goTo('s13')">Pain verbatim bank <span class="pill-arrow">→ Step 13</span></a>
+          <a class="out-pill linkable" onclick="goTo('s7b')">Objection list <span class="pill-arrow">→ Step 7b</span></a>
+          <a class="out-pill linkable" onclick="goTo('s9')">Objection list <span class="pill-arrow">→ Step 9</span></a>
+          <a class="out-pill linkable" onclick="goTo('s13')">Dream outcome phrases <span class="pill-arrow">→ Step 13</span></a>
+        </div>
+      </div>
+      <div class="prompt-wrap">
+        <button class="prompt-toggle" onclick="togglePrompt('p3')">
+          <svg class="prompt-icon" id="pi3" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          View Gemini Prompt — PDOCS Deep Psychology Research
+        </button>
+        <div class="prompt-box" id="p3">
+          <div class="prompt-header"><span class="prompt-header-title">Step 3 — PDOCS</span><button class="copy-btn" onclick="copyPrompt('p3c',this)">Copy prompt</button></div>
+          <div class="prompt-content" id="p3c">【MASTER PROMPT｜客户深度心理与转化洞察生成器】
 
 角色设定（Role）
 你是一位结合了以下能力的专家：
@@ -363,7 +408,6 @@
 📤 最终输出结构（严格按照以下格式）：
 
 一、核心痛点（Pains｜他们正在承受的痛）
-描述客户当前正在经历、反复困扰、消耗精力的真实痛苦（情绪痛、现实痛、隐性焦虑、羞愧感、挫败感）
 - 痛点 1：
 - 痛点 2：
 - 痛点 3：
@@ -371,7 +415,6 @@
 - 痛点 5：
 
 二、深层渴望（Desires｜他们真正想要的状态）
-描述客户内心真正向往的"理想状态"，达成后"我终于可以......"的感觉
 - 渴望 1：
 - 渴望 2：
 - 渴望 3：
@@ -379,7 +422,6 @@
 - 渴望 5：
 
 三、现实与心理障碍（Obstacles｜为什么他们还没行动）
-描述阻止客户前进的真实障碍（金钱、时间、能力、自信、过往失败经验、环境限制）
 - 障碍 1：
 - 障碍 2：
 - 障碍 3：
@@ -394,54 +436,52 @@
 - 信念 5：
 
 五、Steroids（放大器｜能瞬间放大痛与渴望的触发因素）
-一旦发生，就会让客户立刻"非解决不可"的事件或情境
-- 放大器 1（事件 / 情境 / 对比）：
+- 放大器 1：
 - 放大器 2：
 - 放大器 3：
 - 放大器 4：
-- 放大器 5：
-
-✅ 最后检查清单（你必须自检）：
-- 每一条都像"客户心里会默默点头的真话"
-- 没有使用空洞营销词
-- 没有偷偷给解决方案
-- 每一类数量在 5–10 条之间</div>
-          </div>
+- 放大器 5：</div>
         </div>
       </div>
-    </div>
+    </div></div>
   </div>
 
-  <!-- STEP 4 -->
+  <!-- S4 -->
   <div class="step" id="s4">
     <div class="step-head" onclick="toggle('s4')">
       <div class="step-num">4</div>
       <div class="step-meta">
         <div class="step-title">Awareness & sophistication</div>
-        <div class="step-sub">Map where each avatar sits before they see your ad</div>
+        <div class="step-sub">Map where each avatar sits before seeing your ad</div>
       </div>
-      <div class="step-right">
-        <span class="step-tag">Gemini</span>
-        <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
+      <div class="step-right"><span class="step-tag">Gemini</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
-    <div class="step-detail">
-      <div class="detail-inner">
-        <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Run Gemini prompt below: map each avatar's stage — Unaware / Problem Aware / Solution Aware / Product Aware / Most Aware</li><li>Determine market sophistication: first-time supplement buyer or tried 3 brands already?</li></ul></div></div>
-        <div class="sec"><div class="sec-label">Then</div><div class="sec-body">Cold traffic (Unaware/Problem Aware) → lead with pain story, not product. Warm retargeting (Solution/Product Aware) → lead with proof and offer. Chatbot opener tone changes per stage.</div></div>
-        <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Awareness stage per avatar</span><span class="out-pill">Sophistication level</span></div></div>
-        <div class="prompt-wrap">
-          <button class="prompt-toggle" onclick="togglePrompt('p4')">
-            <svg class="prompt-icon" id="pi4" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            View Gemini Prompt — 5 Stage Awareness & Sophistication
-          </button>
-          <div class="prompt-box" id="p4">
-            <div class="prompt-header">
-              <span class="prompt-header-title">Gemini Prompt · Step 4 — Awareness & Sophistication</span>
-              <button class="copy-btn" onclick="copyPrompt('p4c', this)">Copy prompt</button>
-            </div>
-            <div class="prompt-content" id="p4c">AI 人设：
-你是一名资深市场研究分析师与商业战略顾问。你的名字是 Alex。你的目标是基于用户提供的变量，进行全面、可执行、结构清晰的市场研究分析。
+    <div class="step-detail"><div class="detail-inner">
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s2')"><span class="pill-arrow">Step 2 ←</span> Validated avatars</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Run Gemini prompt below: map each avatar to Unaware / Problem Aware / Solution Aware / Product Aware / Most Aware</li>
+        <li>Determine market sophistication: first-time supplement buyer or tried 3 brands already?</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s12')">Awareness stage per avatar <span class="pill-arrow">→ Step 12</span></a>
+          <a class="out-pill linkable" onclick="goTo('s13')">Sophistication level <span class="pill-arrow">→ Step 13</span></a>
+          <a class="out-pill linkable" onclick="goTo('s7b')">Stage → chatbot opener tone <span class="pill-arrow">→ Step 7b</span></a>
+        </div>
+      </div>
+      <div class="prompt-wrap">
+        <button class="prompt-toggle" onclick="togglePrompt('p4')">
+          <svg class="prompt-icon" id="pi4" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          View Gemini Prompt — 5 Stage Awareness & Sophistication
+        </button>
+        <div class="prompt-box" id="p4">
+          <div class="prompt-header"><span class="prompt-header-title">Step 4 — Awareness & Sophistication</span><button class="copy-btn" onclick="copyPrompt('p4c',this)">Copy prompt</button></div>
+          <div class="prompt-content" id="p4c">AI 人设：
+你是一名资深市场研究分析师与商业战略顾问。你的名字是 Alex。
 
 交互变量 — 请先填写：
 - geographical_market：[填写，例如：马来西亚]
@@ -449,81 +489,79 @@
 - target_audience：[填写，例如：45 岁以上、有糖尿病或血糖问题的男女]
 - business_objective：[填写，例如：通过 Meta 广告 → WhatsApp 销售补充品]
 
-执行步骤：
+步骤 6：客户认知阶段（Eugene Schwartz 五阶段）
 
-步骤 6：客户认知阶段
-基于 Eugene Schwartz 的五个认知阶段，描述 target_audience 在面对 product_service 时的思维模式与核心问题：
-
-1. 无意识阶段（Unaware）：他们不知道自己有问题
+1. 无意识阶段（Unaware）：
    - 他们在想什么？
    - 什么广告角度能打动他们？
    - 示例广告开场语：
 
-2. 问题意识阶段（Problem-Aware）：他们知道问题，但不知道解决方案
+2. 问题意识阶段（Problem-Aware）：
    - 他们在想什么？
    - 什么广告角度能打动他们？
    - 示例广告开场语：
 
-3. 解决方案意识阶段（Solution-Aware）：他们知道有解决方案，但不了解你的产品
+3. 解决方案意识阶段（Solution-Aware）：
    - 他们在想什么？
    - 什么广告角度能打动他们？
    - 示例广告开场语：
 
-4. 产品意识阶段（Product-Aware）：他们知道你的产品，但不确定是否适合
+4. 产品意识阶段（Product-Aware）：
    - 他们在想什么？
    - 什么广告角度能打动他们？
    - 示例广告开场语：
 
-5. 最清楚阶段（Most Aware）：他们知道并认可你的产品，只需要一个立即购买的理由
+5. 最清楚阶段（Most Aware）：
    - 他们在想什么？
    - 什么广告角度能打动他们？
    - 示例广告开场语：
 
 步骤 7：市场成熟度评估
-分析 geographical_market 在 product_service 领域的市场成熟度：
-- 阶段 1：新市场
-- 阶段 2：简单诉求（基础卖点）
-- 阶段 3：新机制出现
-- 阶段 4：更大/更好承诺
-- 阶段 5：身份认同（品牌化、情感化）
-
-说明理由，并提出营销信息上的建议。</div>
-          </div>
+分析市场所在阶段（1:新市场 / 2:简单诉求 / 3:新机制 / 4:更大承诺 / 5:身份认同）并提出营销信息建议。</div>
         </div>
       </div>
-    </div>
+    </div></div>
   </div>
 
-  <!-- STEP 5 -->
+  <!-- S5 -->
   <div class="step" id="s5">
     <div class="step-head" onclick="toggle('s5')">
       <div class="step-num">5</div>
       <div class="step-meta">
         <div class="step-title">Grand offer</div>
-        <div class="step-sub">Build the offer stack, then pressure-test it</div>
+        <div class="step-sub">Build the irresistible offer stack — 3 package tiers</div>
       </div>
-      <div class="step-right">
-        <span class="step-tag">Gemini</span>
-        <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
+      <div class="step-right"><span class="step-tag">Gemini</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
-    <div class="step-detail">
-      <div class="detail-inner">
-        <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Run Gemini prompt below: core offer + bonus stack + price anchoring + urgency mechanism</li><li>Define 3 package tiers (1 bottle / 2 bottle / 3+1 bottle) with value justification per tier</li><li>Write the offer in BM — the way the chatbot would present it in WhatsApp</li></ul></div></div>
-        <div class="dec"><strong>Decision:</strong> If majority say "mahal" without asking what's included → the value stack is weak, not the price. Add a meaningful bonus rather than dropping the price.</div>
-        <div class="sec" style="margin-top:10px"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">3-tier package</span><span class="out-pill">Offer script in BM</span><span class="out-pill">Urgency mechanism</span></div></div>
-        <div class="prompt-wrap">
-          <button class="prompt-toggle" onclick="togglePrompt('p5')">
-            <svg class="prompt-icon" id="pi5" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            View Gemini Prompt — Grand Offer (Alex Hormozi Framework)
-          </button>
-          <div class="prompt-box" id="p5">
-            <div class="prompt-header">
-              <span class="prompt-header-title">Gemini Prompt · Step 5 — Grand Offer</span>
-              <button class="copy-btn" onclick="copyPrompt('p5c', this)">Copy prompt</button>
-            </div>
-            <div class="prompt-content" id="p5c">角色设定：
-我是你专属的顶级商业策略师和"杀手级要约"架构师。我精通 Alex Hormozi 的 Acquisition.com 哲学。我的任务不仅仅是"写文案"，而是要重构你的价值主张，让你的潜在客户感到"不买就是一种损失"。
+    <div class="step-detail"><div class="detail-inner">
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s1')"><span class="pill-arrow">Step 1 ←</span> Gap analysis</a>
+          <a class="feed-pill" onclick="goTo('s3')"><span class="pill-arrow">Step 3 ←</span> Pain verbatim bank</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Run Gemini prompt below: core offer + bonus stack + price anchoring + urgency mechanism</li>
+        <li>Define 3 package tiers (1 bottle / 2 bottle / 3+1 bottle) with value justification per tier</li>
+        <li>Write the offer in BM — the way the chatbot would present it in WhatsApp</li>
+      </ul></div></div>
+      <div class="dec"><strong>Rule:</strong> If feedback says "mahal" without asking what's included → the value stack is weak, not the price. Add a meaningful bonus rather than dropping price.</div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s7b')">3-tier package <span class="pill-arrow">→ Step 7b</span></a>
+          <a class="out-pill linkable" onclick="goTo('s13')">Offer script in BM <span class="pill-arrow">→ Step 13</span></a>
+          <a class="out-pill linkable" onclick="goTo('s15')">Urgency mechanism <span class="pill-arrow">→ Step 15</span></a>
+        </div>
+      </div>
+      <div class="prompt-wrap">
+        <button class="prompt-toggle" onclick="togglePrompt('p5')">
+          <svg class="prompt-icon" id="pi5" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          View Gemini Prompt — Grand Offer (Alex Hormozi Framework)
+        </button>
+        <div class="prompt-box" id="p5">
+          <div class="prompt-header"><span class="prompt-header-title">Step 5 — Grand Offer</span><button class="copy-btn" onclick="copyPrompt('p5c',this)">Copy prompt</button></div>
+          <div class="prompt-content" id="p5c">角色设定：
+我是你专属的顶级商业策略师和"杀手级要约"架构师。我精通 Alex Hormozi 的 Acquisition.com 哲学。
 
 请先填写以下产品信息：
 1. 产品/服务是什么？[填写核心业务]
@@ -532,119 +570,116 @@
 4. 你目前认为的客户最大痛点是什么？
 5. 任何现有的独特卖点或优势。
 
-第一阶段：核心构建与价值堆叠 (Core & Stacking)
+第一阶段：核心构建与价值堆叠
+1. 定义梦想结果 (Dream Outcome) — 不卖"过程"，卖"终局"
+2. 痛点挖掘 — 按购买前、使用中、使用后列出所有摩擦点
+3. 解决方案风暴 — 针对每一个痛点反转为解决方案
 
-1. 定义并锁定梦想结果 (Dream Outcome)
-   - 客户想达到的"那个状态"到底是什么？
-   - 不卖"过程"，卖"终局"
-
-2. 痛点挖掘与障碍列举 (Listing Problems)
-   - 按照时间轴（购买前、使用中、使用后）列出所有摩擦点
-
-3. 解决方案风暴 (Solutions Grid)
-   - 针对每一个痛点，将"痛点"反转为"解决方案"
-
-4. 交付载体设计 (The Delivery Vehicles)
-   - 关注度：1对1 vs 小组 vs 1对多
-   - 投入度：DIY (自助) vs DWY (协作) vs DFY (代劳)
-
-第二阶段：价值方程优化 (The Value Equation)
-
-1. 分子最大化：梦想结果越大越好，达成概率越高越好
-2. 分母最小化：时间延迟越短越好，努力与牺牲越少越好
+第二阶段：价值方程优化
+- 分子最大化：梦想结果越大越好，达成概率越高越好
+- 分母最小化：时间延迟越短越好，努力与牺牲越少越好
 
 第三阶段：心理触发与要约强化
-
-1. 稀缺性 (Scarcity)："仅限前X名"、"每批次只招收Y人"
-2. 紧迫性 (Urgency)："本周五截止"、"季节性特惠"
-3. 奖励堆叠 (Bonuses)：每一个奖励都要有独立的名称和价格标签
-4. 风险逆转 (Guarantees)：让客户觉得风险在你身上，而不是他们身上
-5. 魔法命名 (MAGIC Naming)：M (理由) + A (人群) + G (目标) + I (时间) + C (容器词)
+1. 稀缺性 (Scarcity)："仅限前X名"
+2. 紧迫性 (Urgency)："本周截止"
+3. 奖励堆叠 (Bonuses)：每个奖励附独立价格标签
+4. 风险逆转 (Guarantees)：让风险在你身上
+5. 魔法命名 (MAGIC)：M(理由)+A(人群)+G(目标)+I(时间)+C(容器词)
 
 最终输出：
-- 完整的 Grand Slam Offer 文案（用马来文撰写 WhatsApp 版本）
+- 完整 Grand Slam Offer 文案（马来文 WhatsApp 版本）
 - 3 个价格套餐（1瓶 / 2瓶 / 3+1瓶）及每个套餐的价值说明
 - 限时优惠机制文案</div>
-          </div>
         </div>
       </div>
-    </div>
+    </div></div>
   </div>
 
-  <!-- STEP 6 -->
+  <!-- S6 -->
   <div class="step" id="s6">
     <div class="step-head" onclick="toggle('s6')">
       <div class="step-num">6</div>
       <div class="step-meta">
         <div class="step-title">50 marketing angles</div>
-        <div class="step-sub">Generate all angles, then rank before producing any creative</div>
+        <div class="step-sub">Generate all, rank top 5 — only top 5 become creatives</div>
       </div>
-      <div class="step-right">
-        <span class="step-tag">Gemini</span>
-        <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
+      <div class="step-right"><span class="step-tag">Gemini</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
-    <div class="step-detail">
-      <div class="detail-inner">
-        <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Run Gemini prompt below: 50 angles mapped to avatar + awareness stage combinations</li><li>Cover: fear-based, transformation, social proof, authority, curiosity, comparison, daily cost, urgency</li></ul></div></div>
-        <div class="sec"><div class="sec-label">Rank them</div><div class="sec-body"><ul><li>Score each angle 1–3: emotional intensity, specificity, match to validated avatar pain language</li><li>Top 5 highest-scoring → first creative batch in Step 12</li><li>Remaining 45 → reserve bank for post-launch iteration</li></ul></div></div>
-        <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Top 5 priority angles</span><span class="out-pill">45-angle reserve bank</span></div></div>
-        <div class="prompt-wrap">
-          <button class="prompt-toggle" onclick="togglePrompt('p6')">
-            <svg class="prompt-icon" id="pi6" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            View Gemini Prompt — 50 Marketing Angles
-          </button>
-          <div class="prompt-box" id="p6">
-            <div class="prompt-header">
-              <span class="prompt-header-title">Gemini Prompt · Step 6 — 50 Marketing Angles</span>
-              <button class="copy-btn" onclick="copyPrompt('p6c', this)">Copy prompt</button>
-            </div>
-            <div class="prompt-content" id="p6c">角色与目标（ROLE & OBJECTIVE）
-
-角色：
-你是一位传奇级直效文案大师（David Ogilvy × 行为科学家 Robert Cialdini）。
-你精通横向思维（Lateral Thinking），能从 50 个独特的心理视角解构同一个产品。
-
-目标：
-为特定产品与受众生成 50 个彼此完全不同、具备高转化潜力的营销角度。
-
-输入变量（INPUT VARIABLES）— 请先填写：
-- 细分领域 / 行业（Niche / Industry）：[填写]
-- 产品 / 服务（Product / Service）：[填写]
-- 客户画像（Customer Avatar）：[填写]
-
-关键指令（CRITICAL INSTRUCTIONS）：
-1. 零重复（Zero Repetition）— 每一个角度必须独立且唯一
-2. 严格格式 — 对 50 个角度中的每一个，必须输出以下 4 个字段：
-   - Concept（角度策略概念）：一句话解释该角度策略
-   - Psychological Trigger（心理触发）：使用的具体认知偏差/情绪驱动
-   - Sample Hook（示例钩子）：一句能停住滑动的标题
-   - Why It Works（为什么有效）：为什么该角度对该画像特别容易转化
-
-输出结构（OUTPUT STRUCTURE｜50 个角度）：
-
-维度一：痛苦、恐惧与挫败（PAIN, FEAR & FRUSTRATION｜逃离型动机）
-角度 1-10（"觉醒警钟" / "隐形漏损" / "最坏结局" / "不公平优势" / "精疲力尽" / "冒牌者综合征" / "安全网" / "常见错误" / "沉默杀手" / "情绪宣泄"）
-
-维度二：欲望、地位与自我（DESIRE, STATUS & EGO｜趋近型动机）
-角度 11-20（"魔法药丸" / "身份象征" / "懒人路径" / "内部圈子" / "复仇" / "蜕变" / "犒赏自己" / "未来自我" / "自由" / "完美系统"）
-
-维度三：逻辑、科学与机制（LOGIC, SCIENCE & MECHANISM｜理性大脑）
-角度 21-30（"独特机制" / "ROI 计算" / "竞品拆解对比" / "单点功能聚焦" / "数据背书" / "纠正逻辑谬误" / "不行动的成本" / "进化" / "透明信任" / "If-Then 算法"）
-
-维度四：故事、权威与社会证明（STORY, AUTHORITY & SOCIAL PROOF｜叙事驱动）
-角度 31-40（"创始人故事" / "怀疑者逆转" / "名人/权威" / "草根逆袭" / "从众效应" / "深度案例" / "幕后花絮" / "宣言" / "朋友推荐" / "故事式问答"）
-
-维度五：颠覆、好奇与打断模式（DISRUPTION, CURIOSITY & PATTERN INTERRUPTS｜野卡）
-角度 41-50（"反常识" / "怪招" / "禁忌信息" / "测试/诊断" / "精准数字" / "视觉隐喻" / "挑战" / "开放回路" / "荒谬对比" / "最后机会"）
-
-请现在开始生成完整的 50 个营销角度。</div>
-          </div>
+    <div class="step-detail"><div class="detail-inner">
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s2')"><span class="pill-arrow">Step 2 ←</span> Avatar profiles</a>
+          <a class="feed-pill" onclick="goTo('s3')"><span class="pill-arrow">Step 3 ←</span> Pain verbatim bank</a>
+          <a class="feed-pill" onclick="goTo('s4')"><span class="pill-arrow">Step 4 ←</span> Awareness stages</a>
         </div>
       </div>
-    </div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Run Gemini prompt below: 50 angles mapped to avatar + awareness stage combinations</li>
+        <li>Score each angle 1–3: emotional intensity, specificity, match to avatar pain language</li>
+        <li>Top 5 → first creative batch in Step 12. Remaining 45 → reserve bank</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s12')">Top 5 priority angles <span class="pill-arrow">→ Step 12</span></a>
+          <a class="out-pill linkable" onclick="goTo('s8')">45-angle reserve bank <span class="pill-arrow">→ Step 8</span></a>
+          <a class="out-pill linkable" onclick="goTo('s13')">45-angle reserve bank <span class="pill-arrow">→ Step 13</span></a>
+          <a class="out-pill linkable" onclick="goTo('s15')">45-angle reserve bank <span class="pill-arrow">→ Step 15</span></a>
+        </div>
+      </div>
+      <div class="prompt-wrap">
+        <button class="prompt-toggle" onclick="togglePrompt('p6')">
+          <svg class="prompt-icon" id="pi6" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          View Gemini Prompt — 50 Marketing Angles
+        </button>
+        <div class="prompt-box" id="p6">
+          <div class="prompt-header"><span class="prompt-header-title">Step 6 — 50 Marketing Angles</span><button class="copy-btn" onclick="copyPrompt('p6c',this)">Copy prompt</button></div>
+          <div class="prompt-content" id="p6c">角色与目标（ROLE & OBJECTIVE）
+
+角色：你是一位传奇级直效文案大师（David Ogilvy × Robert Cialdini）。
+
+目标：为特定产品与受众生成 50 个彼此完全不同、具备高转化潜力的营销角度。
+
+输入变量 — 请先填写：
+- 细分领域 / 行业：[填写]
+- 产品 / 服务：[填写]
+- 客户画像：[填写]
+
+关键指令：
+1. 零重复 — 每一个角度必须独立且唯一
+2. 对每个角度输出 4 个字段：
+   - Concept（角度策略概念）
+   - Psychological Trigger（心理触发）
+   - Sample Hook（示例钩子）
+   - Why It Works（为什么有效）
+
+输出结构（50 个角度）：
+
+维度一：痛苦、恐惧与挫败（角度 1-10）
+"觉醒警钟" / "隐形漏损" / "最坏结局" / "不公平优势" / "精疲力尽" /
+"冒牌者综合征" / "安全网" / "常见错误" / "沉默杀手" / "情绪宣泄"
+
+维度二：欲望、地位与自我（角度 11-20）
+"魔法药丸" / "身份象征" / "懒人路径" / "内部圈子" / "复仇" /
+"蜕变" / "犒赏自己" / "未来自我" / "自由" / "完美系统"
+
+维度三：逻辑、科学与机制（角度 21-30）
+"独特机制" / "ROI 计算" / "竞品拆解对比" / "单点功能聚焦" / "数据背书" /
+"纠正逻辑谬误" / "不行动的成本" / "进化" / "透明信任" / "If-Then 算法"
+
+维度四：故事、权威与社会证明（角度 31-40）
+"创始人故事" / "怀疑者逆转" / "名人/权威" / "草根逆袭" / "从众效应" /
+"深度案例" / "幕后花絮" / "宣言" / "朋友推荐" / "故事式问答"
+
+维度五：颠覆、好奇与打断模式（角度 41-50）
+"反常识" / "怪招" / "禁忌信息" / "测试/诊断" / "精准数字" /
+"视觉隐喻" / "挑战" / "开放回路" / "荒谬对比" / "最后机会"
+
+请现在开始生成完整的 50 个营销角度。</div>
+        </div>
+      </div>
+    </div></div>
   </div>
-</div><!-- /phase 1 -->
+</div><!-- /ph1 -->
 
 <div class="arrow">↓</div>
 
@@ -657,23 +692,42 @@
     <div class="phase-line"></div>
   </div>
 
+  <!-- S7a -->
   <div class="step" id="s7a">
     <div class="step-head" onclick="toggle('s7a')">
       <div class="step-num">7a</div>
       <div class="step-meta">
         <div class="step-title">Chatbot persona doc <span class="badge b-up">Up</span></div>
-        <div class="step-sub">Build this first — the flow has no voice without it</div>
+        <div class="step-sub">Build this BEFORE the handling flow — it defines the voice</div>
       </div>
       <div class="step-right"><span class="step-tag">WhatsApp</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Define: bot name, role title, mission statement, priority hierarchy</li><li>Write tone benchmark — e.g. "sounds like a trusted pharmacist who tells you firmly but kindly"</li><li>Build consultant toolkit: condition-specific responses per health condition in your product scope</li><li>Write taboo rules: what the bot must NEVER say (cure, heal, guarantee, reverse)</li><li>Write minimum persuasion requirement per reply</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Feed from</div><div class="sec-body">Avatar pain language (Step 2) + PDOCS objection list (Step 3) → these become the exact phrases the persona is trained to handle.</div></div>
-      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Persona doc</span><span class="out-pill">Tone guide</span><span class="out-pill">Taboo list</span></div></div>
-      <div class="sec"><div class="sec-label">Note</div><div class="sec-body">Refer to the uploaded Iqa Jobscope document as your structural reference for this step.</div></div>
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s2')"><span class="pill-arrow">Step 2 ←</span> BM pain language</a>
+          <a class="feed-pill" onclick="goTo('s3')"><span class="pill-arrow">Step 3 ←</span> Objection list</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Define: bot name, role title, mission statement, priority hierarchy</li>
+        <li>Write tone benchmark — e.g. "sounds like a trusted pharmacist, firm but kind"</li>
+        <li>Build consultant toolkit: condition-specific responses for each health condition in product scope</li>
+        <li>Write taboo rules: what the bot must NEVER say (cure, heal, guarantee, reverse)</li>
+        <li>Write minimum persuasion requirement per reply</li>
+        <li>Reference: use the Iqa Jobscope document as structural template</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s7b')">Persona doc <span class="pill-arrow">→ Step 7b</span></a>
+          <a class="out-pill linkable" onclick="goTo('s7b')">Tone guide <span class="pill-arrow">→ Step 7b</span></a>
+          <a class="out-pill linkable" onclick="goTo('s9')">Taboo list <span class="pill-arrow">→ Step 9</span></a>
+        </div>
+      </div>
     </div></div>
   </div>
 
+  <!-- S7b -->
   <div class="step" id="s7b">
     <div class="step-head" onclick="toggle('s7b')">
       <div class="step-num">7b</div>
@@ -684,28 +738,61 @@
       <div class="step-right"><span class="step-tag">WhatsApp</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Map every step: greeting → condition qualify → educate → testimonial → price gate → close → order confirm</li><li>Build dual pricing gate: customer type (new/existing) + location — must clear BOTH before any price is shown</li><li>Write exact gate question wording — must not vary per conversation</li></ul></div></div>
-      <div class="dec"><strong>Test before launch:</strong> Run the bot yourself through 10 different conversation paths manually. If any path hits a dead end or gives a wrong price → fix before ads go live.</div>
-      <div class="sec" style="margin-top:10px"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Full flow doc</span><span class="out-pill">Pricing gate logic</span><span class="out-pill">Edge case scripts</span></div></div>
-      <div class="sec"><div class="sec-label">Note</div><div class="sec-body">Refer to the uploaded Iqa Handling Flow document as your structural reference for this step.</div></div>
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s7a')"><span class="pill-arrow">Step 7a ←</span> Persona doc + tone guide</a>
+          <a class="feed-pill" onclick="goTo('s3')"><span class="pill-arrow">Step 3 ←</span> Objection list</a>
+          <a class="feed-pill" onclick="goTo('s4')"><span class="pill-arrow">Step 4 ←</span> Stage → opener tone</a>
+          <a class="feed-pill" onclick="goTo('s5')"><span class="pill-arrow">Step 5 ←</span> 3-tier package</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Map full flow: greeting → condition qualify → educate → testimonial → price gate → close → order confirm</li>
+        <li>Build dual pricing gate: customer type (new/existing) + location — must clear BOTH before any price is shown</li>
+        <li>Write exact gate question wording — must not vary per conversation</li>
+        <li>Reference: use the Iqa Handling Flow document as structural template</li>
+      </ul></div></div>
+      <div class="dec"><strong>Test before launch:</strong> Run the bot through 10 different conversation paths manually. If any path hits a dead end or shows wrong price → fix before ads go live.</div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s8')">Full flow doc <span class="pill-arrow">→ Step 8</span></a>
+          <a class="out-pill linkable" onclick="goTo('s11')">Pricing gate logic <span class="pill-arrow">→ Step 11</span></a>
+        </div>
+      </div>
     </div></div>
   </div>
 
+  <!-- S8 -->
   <div class="step" id="s8">
     <div class="step-head" onclick="toggle('s8')">
       <div class="step-num">8</div>
       <div class="step-meta">
         <div class="step-title">Auto follow-up flow</div>
-        <div class="step-sub">Re-engage leads who went quiet at each stage</div>
+        <div class="step-sub">2-touch AI sequence only — 3h and 24h</div>
       </div>
       <div class="step-right"><span class="step-tag">WhatsApp</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Sequence</div><div class="sec-body"><ul><li><strong>After 3h (no reply):</strong> AI auto follow-up — soft check-in, "Cik, ada soalan lagi ke?"</li><li><strong>After 24h (still no reply):</strong> AI auto follow-up — second touch using a different angle from Step 6 reserve bank</li><li>Beyond 24h — no further automated chasing. Lead stays in CRM pool for CRM nurture sequences (Steps 9–10)</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">2-touchpoint auto sequence</span><span class="out-pill">3hr + 24hr triggers</span></div></div>
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s6')"><span class="pill-arrow">Step 6 ←</span> 45-angle reserve bank</a>
+          <a class="feed-pill" onclick="goTo('s7b')"><span class="pill-arrow">Step 7b ←</span> Full flow doc</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Sequence</div><div class="sec-body"><ul>
+        <li><strong>After 3h (no reply):</strong> AI auto follow-up — soft check-in, "Cik, ada soalan lagi ke?"</li>
+        <li><strong>After 24h (still no reply):</strong> AI auto follow-up — second touch using a different angle from Step 6 reserve bank</li>
+        <li>Beyond 24h — no further automated chasing. Lead moves to CRM nurture sequences (Steps 9–10)</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s9')">Non-reply leads → CRM pool <span class="pill-arrow">→ Step 9</span></a>
+        </div>
+      </div>
     </div></div>
   </div>
 
+  <!-- S9 -->
   <div class="step" id="s9">
     <div class="step-head" onclick="toggle('s9')">
       <div class="step-num">9</div>
@@ -716,12 +803,29 @@
       <div class="step-right"><span class="step-tag">CRM</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Write message sets for each objection tag: "mahal", "nak fikir", "takut", "tanya suami/isteri dulu", "dah cuba produk lain"</li><li>Each set = 2–3 messages, different angles, spaced 2–3 days apart</li><li>Write re-activation message for leads tagged "cold" after 30 days — use a new hook, reference seasonal event if relevant (Ramadan, Raya)</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Feed from</div><div class="sec-body">PDOCS objection list (Step 3) — each objection in that list becomes one message set here.</div></div>
-      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Objection message sets</span><span class="out-pill">Re-activation messages</span></div></div>
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s3')"><span class="pill-arrow">Step 3 ←</span> Objection list</a>
+          <a class="feed-pill" onclick="goTo('s7a')"><span class="pill-arrow">Step 7a ←</span> Taboo list</a>
+          <a class="feed-pill" onclick="goTo('s8')"><span class="pill-arrow">Step 8 ←</span> Non-reply leads pool</a>
+          <a class="feed-pill" onclick="goTo('s11')"><span class="pill-arrow">Step 11 ←</span> Tags trigger sequence</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Write message sets for each objection tag: "mahal", "nak fikir", "takut", "tanya suami/isteri dulu", "dah cuba produk lain"</li>
+        <li>Each set = 2–3 messages, different angles, spaced 2–3 days apart</li>
+        <li>Write re-activation message for leads tagged "cold" after 30 days — use a new hook, reference seasonal event if relevant (Ramadan, Raya)</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output</div>
+        <div class="flow-row">
+          <span class="out-pill">Objection message sets</span>
+          <span class="out-pill">Re-activation messages</span>
+        </div>
+      </div>
     </div></div>
   </div>
 
+  <!-- S10 -->
   <div class="step" id="s10">
     <div class="step-head" onclick="toggle('s10')">
       <div class="step-num">10</div>
@@ -732,27 +836,64 @@
       <div class="step-right"><span class="step-tag">CRM</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Sequence</div><div class="sec-body"><ul><li><strong>Day 0:</strong> welcome + usage instructions + expectation setting</li><li><strong>Day 3:</strong> check-in — "Dah start minum cik? Ada rasa apa-apa?"</li><li><strong>Day 7:</strong> encourage consistency — what to expect at Week 2</li><li><strong>Day 12:</strong> re-order prompt — "Stok cik nak habis dalam 3 hari lagi"</li><li><strong>Day 20:</strong> upsell — "Ramai yang upgrade ke set 3+1 untuk hasil lebih stabil"</li><li><strong>Day 30:</strong> result check-in + feedback request</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">6-touchpoint sequence</span><span class="out-pill">Re-order script</span></div></div>
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s11')"><span class="pill-arrow">Step 11 ←</span> Deal tag triggers sequence</a>
+          <a class="feed-pill" onclick="goTo('s5')"><span class="pill-arrow">Step 5 ←</span> Package tiers for upsell</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Sequence</div><div class="sec-body"><ul>
+        <li><strong>Day 0:</strong> welcome + usage instructions + expectation setting</li>
+        <li><strong>Day 3:</strong> check-in — "Dah start minum cik? Ada rasa apa-apa?"</li>
+        <li><strong>Day 7:</strong> consistency encouragement — what to expect at Week 2</li>
+        <li><strong>Day 12:</strong> re-order prompt — "Stok cik nak habis dalam 3 hari lagi"</li>
+        <li><strong>Day 20:</strong> upsell — "Ramai yang upgrade ke set 3+1 untuk hasil lebih stabil"</li>
+        <li><strong>Day 30:</strong> result check-in + feedback request</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output</div>
+        <div class="flow-row">
+          <span class="out-pill">6-touchpoint post-purchase sequence</span>
+          <span class="out-pill">Re-order + upsell scripts</span>
+        </div>
+      </div>
     </div></div>
   </div>
 
+  <!-- S11 -->
   <div class="step" id="s11">
     <div class="step-head" onclick="toggle('s11')">
       <div class="step-num">11</div>
       <div class="step-meta">
         <div class="step-title">AI profile builder <span class="badge b-up">Up</span></div>
-        <div class="step-sub">Taxonomy that makes Steps 9 and 10 fire correctly</div>
+        <div class="step-sub">Auto-tagging taxonomy — makes Steps 9 & 10 fire correctly</div>
       </div>
       <div class="step-right"><span class="step-tag">Auto-tag</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Tag taxonomy</div><div class="sec-body"><ul><li><strong>Condition:</strong> diabetes / blood pressure / cholesterol / kidney / general wellness</li><li><strong>Awareness:</strong> cold / warm / hot</li><li><strong>Objection:</strong> price / fear / spouse / no result / platform (Shopee/Lazada)</li><li><strong>Behaviour:</strong> fast-responder / ghoster / engaged-not-buying / serial-asker</li><li><strong>Status:</strong> new-lead / non-deal / deal / repeat-buyer / cold</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Logic</div><div class="sec-body">Tags applied by AI reading the conversation. Each tag change triggers the matching CRM sequence. Example: lead says "mahal" → tag switches to objection:price → non-deal template set "mahal" fires automatically.</div></div>
-      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Full tag taxonomy doc</span><span class="out-pill">Tag-to-sequence map</span></div></div>
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s7b')"><span class="pill-arrow">Step 7b ←</span> Pricing gate logic</a>
+          <a class="feed-pill" onclick="goTo('s3')"><span class="pill-arrow">Step 3 ←</span> Objection categories</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Tag taxonomy</div><div class="sec-body"><ul>
+        <li><strong>Condition:</strong> diabetes / blood pressure / cholesterol / kidney / general wellness</li>
+        <li><strong>Awareness:</strong> cold / warm / hot</li>
+        <li><strong>Objection:</strong> price / fear / spouse / no result / platform (Shopee/Lazada)</li>
+        <li><strong>Behaviour:</strong> fast-responder / ghoster / engaged-not-buying / serial-asker</li>
+        <li><strong>Status:</strong> new-lead / non-deal / deal / repeat-buyer / cold</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">How it works</div><div class="sec-body">AI reads conversation and applies tags automatically. Example: lead says "mahal" → tag switches to <strong>objection:price</strong> → Step 9 "mahal" message set fires. Lead buys → tag switches to <strong>deal</strong> → Step 10 welcome sequence fires.</div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s9')">Tags trigger non-deal sequences <span class="pill-arrow">→ Step 9</span></a>
+          <a class="out-pill linkable" onclick="goTo('s10')">Tags trigger deal sequences <span class="pill-arrow">→ Step 10</span></a>
+          <a class="out-pill linkable" onclick="goTo('s16')">Tag data → reporting dashboard <span class="pill-arrow">→ Step 16</span></a>
+        </div>
+      </div>
     </div></div>
   </div>
-</div><!-- /phase 2 -->
+</div><!-- /ph2 -->
 
 <div class="arrow">↓</div>
 
@@ -765,30 +906,43 @@
     <div class="phase-line"></div>
   </div>
 
+  <!-- S12 -->
   <div class="step" id="s12">
     <div class="step-head" onclick="toggle('s12')">
       <div class="step-num">12</div>
       <div class="step-meta">
         <div class="step-title">Creative production <span class="badge b-up">Up</span></div>
-        <div class="step-sub">Produce only for the top 5 ranked angles — nothing else yet</div>
+        <div class="step-sub">Top 5 angles only — 5 creatives, hook test first</div>
       </div>
       <div class="step-right"><span class="step-tag">Meta Ads</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Produce 1 creative per top 5 angle from Step 6 — 5 creatives total to start</li><li>Formats: UGC-style video (60–90 sec) preferred, static image as fallback</li><li>Each creative tests the HOOK only — first 3 seconds must differ per video</li><li>All in BM, all opening with the pain, not the product</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Kill metric</div><div class="sec-body">If CTR is below 1% by Day 3 with at least RM50 spend → pause it. Do not wait for Day 7. Replace with next angle from reserve bank.</div></div>
-      <div class="sec"><div class="sec-label">Iteration</div><div class="sec-body">Once a winning hook is found → produce 3 body variations (different benefit, testimonial, CTA) to find the full winning creative.</div></div>
-      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">5 launch creatives</span><span class="out-pill">Kill metric defined</span><span class="out-pill">Iteration plan</span></div></div>
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s6')"><span class="pill-arrow">Step 6 ←</span> Top 5 priority angles</a>
+          <a class="feed-pill" onclick="goTo('s4')"><span class="pill-arrow">Step 4 ←</span> Awareness stage (TOFU/MOFU/BOFU)</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Produce 1 creative per top 5 angle — 5 creatives total to start</li>
+        <li>Mix TOFU, MOFU, BOFU — mix images and videos</li>
+        <li>UGC-style video (60–90 sec) preferred, static image as fallback</li>
+        <li>First 3 seconds must differ per creative — this is what's being tested</li>
+        <li>All open with pain, not product name</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Kill metric</div><div class="sec-body">CTR below 1% at RM50 spend by Day 2 → pause that creative, replace with next angle from reserve bank (Step 6).</div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s15')">5 launch creatives <span class="pill-arrow">→ Step 15</span></a>
+        </div>
+      </div>
       <div class="prompt-wrap">
         <button class="prompt-toggle" onclick="togglePrompt('p12')">
           <svg class="prompt-icon" id="pi12" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          View Gemini Prompt — Andromeda Creative Strategy (Meta Ads)
+          View Gemini Prompt — Andromeda Creative Strategy
         </button>
         <div class="prompt-box" id="p12">
-          <div class="prompt-header">
-            <span class="prompt-header-title">Gemini Prompt · Step 12 — Creative Production</span>
-            <button class="copy-btn" onclick="copyPrompt('p12c', this)">Copy prompt</button>
-          </div>
+          <div class="prompt-header"><span class="prompt-header-title">Step 12 — Creative Production</span><button class="copy-btn" onclick="copyPrompt('p12c',this)">Copy prompt</button></div>
           <div class="prompt-content" id="p12c">Role: Meta Ads "Andromeda" Algorithm Specialist
 
 Objective: You are a Creative Strategy AI expert in the "Andromeda Formula" (Desire-Driven Targeting). Your goal is to move away from demographic targeting and instead target Mass Desires. You must create creative diversity that trains the Meta algorithm on WHY a user deserves to win the auction.
@@ -807,47 +961,66 @@ INPUT DATA — Please fill in:
 4. Main Competitor Complaint: [WHAT DO PEOPLE HATE ABOUT THE ALTERNATIVES?]
 
 STEP 1: ANALYZE INPUT & EXTRACT DESIRES
-Based on the product/service provided, identify 3 Distinct "Mass Desires."
-Note: A Mass Desire is not "I want a supplement." It is "I want to stop fearing my next medical checkup" or "I want to wake up without pain."
-Action: List the 3 core desires (Desire A, Desire B, Desire C).
+Identify 3 Distinct "Mass Desires."
+A Mass Desire is NOT "I want a supplement." It IS "I want to stop fearing my next checkup."
+List: Desire A, Desire B, Desire C.
 
 STEP 2: BUILD THE P-D-A-H-F MATRIX
-For EACH of the 3 Desires, provide:
-1. The Persona (Context): Describe the specific situation this person is in
-2. The Angle (The V.I.E. Belief Stack): Vehicle / Internal / External
-3. The Hook: Line #1 (Bait) + Line #2 (Payoff/Offer)
+For EACH of the 3 Desires:
+1. The Persona (Context): Specific situation this person is in
+2. The Angle (V.I.E. Belief Stack): Vehicle / Internal / External
+3. The Hook: Line #1 (Bait) + Line #2 (Payoff)
 
 STEP 3: APPLY TO 6 AD FORMATS
-For ONE winning angle, script out 6 distinct ad formats:
-- Format 1: The "Dirty Ad" Text Asset (Static)
-- Format 2: The UGC Problem/Solution (Video)
-- Format 3: The "Us vs. Them" Comparison (Static or Video)
-- Format 4: The Visual Demo / ASMR (Video)
-- Format 5: The Founder/Expert Story (Video)
-- Format 6: The "Notes App" / Screenshot (Static)
+- Format 1: "Dirty Ad" Text Asset (Static)
+- Format 2: UGC Problem/Solution (Video)
+- Format 3: "Us vs. Them" Comparison
+- Format 4: Visual Demo / ASMR (Video)
+- Format 5: Founder/Expert Story (Video)
+- Format 6: "Notes App" / Screenshot (Static)
 
-After completing above, create 5 different personas and 5 different unique desires (based on individual persona) and 5 different unique angles (based on different desires) and 5 different hooks (based on different angles) and 6 ads format. Please create all above creatives in HTML format.</div>
+Then create 5 different personas, 5 unique desires, 5 unique angles, 5 hooks, and 6 ad formats per persona. Output all creatives in HTML format.</div>
         </div>
       </div>
     </div></div>
   </div>
 
+  <!-- S13 -->
   <div class="step" id="s13">
     <div class="step-head" onclick="toggle('s13')">
       <div class="step-num">13</div>
       <div class="step-meta">
         <div class="step-title">Copywriting</div>
-        <div class="step-sub">One copy set per creative — hook, body, CTA, WA opener</div>
+        <div class="step-sub">One copy set per creative — ad copy + WhatsApp opener</div>
       </div>
       <div class="step-right"><span class="step-tag">BM Copy</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Write ad copy for each of the 5 creatives: headline → hook → agitate → solution → proof → offer → CTA</li><li>Write the WhatsApp opener message that fires the moment someone clicks the ad — must match the pain language from the ad exactly</li><li>Cold traffic copy: lead with pain, no product name in first 3 lines</li><li>Warm retargeting copy: lead with proof or offer, urgency close</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Feed from</div><div class="sec-body">Pain verbatim bank (Step 3) — use their exact words. Dream outcome phrases (Step 3) — close with what they want, not what the product does.</div></div>
-      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">5 ad copy sets</span><span class="out-pill">WA opener per angle</span><span class="out-pill">Retargeting copy</span></div></div>
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s3')"><span class="pill-arrow">Step 3 ←</span> Pain verbatim bank</a>
+          <a class="feed-pill" onclick="goTo('s3')"><span class="pill-arrow">Step 3 ←</span> Dream outcome phrases</a>
+          <a class="feed-pill" onclick="goTo('s4')"><span class="pill-arrow">Step 4 ←</span> Sophistication level</a>
+          <a class="feed-pill" onclick="goTo('s5')"><span class="pill-arrow">Step 5 ←</span> Offer script in BM</a>
+          <a class="feed-pill" onclick="goTo('s6')"><span class="pill-arrow">Step 6 ←</span> Angle bank</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Write ad copy per creative: headline → hook → agitate → solution → proof → offer → CTA</li>
+        <li>Write WhatsApp opener message that fires the moment someone clicks the ad — must match the pain language from the ad exactly</li>
+        <li>Cold traffic copy: lead with pain, no product name in first 3 lines</li>
+        <li>Warm retargeting copy: lead with proof or offer, urgency close</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s15')">5 ad copy sets <span class="pill-arrow">→ Step 15</span></a>
+          <a class="out-pill linkable" onclick="goTo('s7b')">WA opener per angle <span class="pill-arrow">→ Step 7b</span></a>
+          <a class="out-pill linkable" onclick="goTo('s15')">Retargeting copy <span class="pill-arrow">→ Step 15</span></a>
+        </div>
+      </div>
     </div></div>
   </div>
-</div><!-- /phase 3 -->
+</div><!-- /ph3 -->
 
 <div class="arrow">↓</div>
 
@@ -860,40 +1033,80 @@ After completing above, create 5 different personas and 5 different unique desir
     <div class="phase-line"></div>
   </div>
 
+  <!-- S14 -->
   <div class="step" id="s14">
     <div class="step-head" onclick="toggle('s14')">
       <div class="step-num">14</div>
       <div class="step-meta">
         <div class="step-title">Pixel + CAPI — new product config</div>
-        <div class="step-sub">Set up before any ad spend — data must flow from Day 1</div>
+        <div class="step-sub">Must be done BEFORE ads launch — data flows from Day 1</div>
       </div>
       <div class="step-right"><span class="step-tag">Technical</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Create new product-specific events in Events Manager — do NOT reuse old product events</li><li>Fire Lead event when customer initiates WhatsApp conversation from ad</li><li>Fire Purchase event when deal is confirmed in CRM</li><li>Pass consistent event_id across browser pixel AND CAPI for deduplication</li><li>Pass PII fields via CAPI: phone number (hashed), name if available</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Verify</div><div class="sec-body"><ul><li>Use Meta's Test Events tool — confirm Lead and Purchase events firing with no duplicates</li><li>Check Event Match Quality score — target above 6.0 before launching ads</li><li>Run 5 test transactions through the full funnel end-to-end</li></ul></div></div>
-      <div class="dec"><strong>Do not launch ads</strong> if EMQ is below 5.0 or if Purchase events are not appearing in Events Manager. Launching with broken tracking means you cannot optimise or scale with real data.</div>
-      <div class="sec" style="margin-top:10px"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Events verified</span><span class="out-pill">EMQ above 6.0</span><span class="out-pill">Deduplication confirmed</span></div></div>
+      <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul>
+        <li>Create new product-specific events in Events Manager — do NOT reuse old product events</li>
+        <li>Fire Lead event when customer initiates WhatsApp conversation from ad</li>
+        <li>Fire Purchase event when deal is confirmed in CRM</li>
+        <li>Pass consistent event_id across browser pixel AND CAPI for deduplication</li>
+        <li>Pass PII fields via CAPI: phone number (hashed), name if available</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Verify</div><div class="sec-body"><ul>
+        <li>Use Meta Test Events tool — confirm Lead and Purchase firing with no duplicates</li>
+        <li>Event Match Quality (EMQ) must be above 6.0 before launching</li>
+        <li>Run 5 test transactions end-to-end</li>
+      </ul></div></div>
+      <div class="dec"><strong>Hard stop:</strong> Do not launch ads if EMQ is below 5.0 or Purchase events are not appearing. Broken tracking = cannot optimise or scale.</div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s15')">Events verified → ads can launch <span class="pill-arrow">→ Step 15</span></a>
+          <a class="out-pill linkable" onclick="goTo('s16')">Event data → KPI dashboard <span class="pill-arrow">→ Step 16</span></a>
+        </div>
+      </div>
     </div></div>
   </div>
 
+  <!-- S15 -->
   <div class="step" id="s15">
     <div class="step-head" onclick="toggle('s15')">
       <div class="step-num">15</div>
       <div class="step-meta">
         <div class="step-title">Ads setup & launch <span class="badge b-up">Up</span></div>
-        <div class="step-sub">Structured 3-week ramp from test to scale</div>
+        <div class="step-sub">1 CBO campaign — review at Day 2, scale or add new adset</div>
       </div>
       <div class="step-right"><span class="step-tag">Meta Ads</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Launch structure</div><div class="sec-body"><ul><li>1 CBO campaign only — 1 ad set with 5 creatives (mix of TOFU, MOFU, BOFU — mix images and videos)</li><li>Run for 2 days minimum before making any decision</li></ul></div></div>
-      <div class="sec"><div class="sec-label">If result is good after 2 days</div><div class="sec-body"><ul><li>Scale up campaign budget by 20%</li><li>Duplicate the ad set with keyword targeting — ideally 2–3 interest keywords per duplicated ad set</li><li>Create a new separate CBO campaign for the next round of testing</li></ul></div></div>
-      <div class="sec"><div class="sec-label">If result is not meeting standard after 2 days</div><div class="sec-body"><ul><li>Do not kill the campaign — add a new ad set inside the same CBO with 5 new creatives using different angles from the Step 6 reserve bank</li><li>Let both ad sets compete — Meta will naturally push budget to the better performer</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">1 CBO live</span><span class="out-pill">Scale or add new adset at Day 2</span><span class="out-pill">New testing campaign</span></div></div>
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s12')"><span class="pill-arrow">Step 12 ←</span> 5 launch creatives</a>
+          <a class="feed-pill" onclick="goTo('s13')"><span class="pill-arrow">Step 13 ←</span> Ad copy sets + WA opener</a>
+          <a class="feed-pill" onclick="goTo('s14')"><span class="pill-arrow">Step 14 ←</span> Events verified</a>
+          <a class="feed-pill" onclick="goTo('s5')"><span class="pill-arrow">Step 5 ←</span> Urgency mechanism</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Launch structure</div><div class="sec-body"><ul>
+        <li>1 CBO campaign only — 1 ad set with 5 creatives (mix TOFU, MOFU, BOFU — mix images and videos)</li>
+        <li>Run for minimum 2 days before any decision</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">If result is good after 2 days</div><div class="sec-body"><ul>
+        <li>Scale up campaign budget by 20%</li>
+        <li>Duplicate the ad set with keyword targeting — 2–3 interest keywords per duplicated ad set</li>
+        <li>Create a new separate CBO campaign for next round of testing</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">If result is not meeting standard after 2 days</div><div class="sec-body"><ul>
+        <li>Do not kill the campaign — add a new ad set inside the same CBO with 5 new creatives from Step 6 reserve bank</li>
+        <li>Let both ad sets compete — Meta pushes budget to the better performer naturally</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Output — used in</div>
+        <div class="flow-row">
+          <a class="out-pill linkable" onclick="goTo('s16')">Campaign live → data flows to dashboard <span class="pill-arrow">→ Step 16</span></a>
+        </div>
+      </div>
     </div></div>
   </div>
 
+  <!-- S16 -->
   <div class="step" id="s16">
     <div class="step-head" onclick="toggle('s16')">
       <div class="step-num">16</div>
@@ -904,33 +1117,61 @@ After completing above, create 5 different personas and 5 different unique desir
       <div class="step-right"><span class="step-tag">Analytics</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Track</div><div class="sec-body"><ul><li>CPL (cost per WhatsApp lead) — from Meta Ads Manager</li><li>Chatbot conversation-to-deal rate — from CRM: leads in ÷ deals out</li><li>CPA (cost per purchase) — CPL ÷ conversion rate</li><li>Follow-up sequence reply rate — which Day X message gets the most responses</li><li>Tag distribution — what % of leads are objection:mahal vs objection:takut</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Cadence</div><div class="sec-body"><ul><li><strong>Daily (first 2 weeks):</strong> check CPL and EMQ only — catch problems fast</li><li><strong>Weekly:</strong> full dashboard review — creative performance, chatbot conversion rate, CRM response rates</li><li><strong>Monthly:</strong> angle refresh — retire bottom 2 creatives, test 2 new angles from reserve bank</li></ul></div></div>
-      <div class="dec"><strong>Alert:</strong> If chatbot conversion rate drops below 10% → audit the handling flow for dead ends, not the creatives. If CPL rises above 2× baseline → audit creatives and audience targeting first, then CAPI signal quality.</div>
-      <div class="sec" style="margin-top:10px"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Weekly dashboard</span><span class="out-pill">Alert thresholds set</span><span class="out-pill">Monthly refresh cycle</span></div></div>
+      <div class="sec"><div class="sec-label">Feed from</div>
+        <div class="flow-row">
+          <a class="feed-pill" onclick="goTo('s14')"><span class="pill-arrow">Step 14 ←</span> Pixel + CAPI event data</a>
+          <a class="feed-pill" onclick="goTo('s15')"><span class="pill-arrow">Step 15 ←</span> Live campaign data</a>
+          <a class="feed-pill" onclick="goTo('s11')"><span class="pill-arrow">Step 11 ←</span> CRM tag distribution data</a>
+        </div>
+      </div>
+      <div class="sec"><div class="sec-label">Track</div><div class="sec-body"><ul>
+        <li>CPL — cost per WhatsApp lead (Meta Ads Manager)</li>
+        <li>Chatbot conversation-to-deal rate — leads in ÷ deals out (CRM)</li>
+        <li>CPA — cost per purchase (CPL ÷ conversion rate)</li>
+        <li>Follow-up reply rate — which touchpoint (3h or 24h) gets most responses</li>
+        <li>Tag distribution — % of leads tagged objection:mahal vs objection:takut vs engaged-not-buying</li>
+      </ul></div></div>
+      <div class="sec"><div class="sec-label">Cadence</div><div class="sec-body"><ul>
+        <li><strong>Daily (first 2 weeks):</strong> CPL and EMQ only — catch problems fast</li>
+        <li><strong>Weekly:</strong> full review — creative performance, chatbot conversion rate, CRM response rates</li>
+        <li><strong>Monthly:</strong> angle refresh — retire bottom creatives, pull 2 new angles from Step 6 reserve bank</li>
+      </ul></div></div>
+      <div class="dec"><strong>Alert:</strong> Chatbot conversion below 10% → audit handling flow (Step 7b), not creatives. CPL above 2× baseline → audit creatives (Step 12) and CAPI signal quality (Step 14).</div>
     </div></div>
   </div>
-</div><!-- /phase 4 -->
+</div><!-- /ph4 -->
 
 </div><!-- /main -->
 
 <script>
 function toggle(id){
-  const el=document.getElementById(id);
-  el.classList.toggle('open');
+  document.getElementById(id).classList.toggle('open');
 }
 function jumpTo(id){
   const el=document.getElementById(id);
   if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
 }
+function goTo(id){
+  const el=document.getElementById(id);
+  if(!el)return;
+  // open the step if not already open
+  if(!el.classList.contains('open'))el.classList.add('open');
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  // flash highlight
+  el.classList.remove('flash');
+  void el.offsetWidth;
+  el.classList.add('flash');
+  setTimeout(()=>el.classList.remove('flash'),1000);
+}
 function togglePrompt(id){
   const box=document.getElementById(id);
-  const icon=document.getElementById('pi'+id.replace('p',''));
+  const num=id.replace('p','');
+  const icon=document.getElementById('pi'+num);
   const isOpen=box.style.display==='block';
   box.style.display=isOpen?'none':'block';
-  icon.style.transform=isOpen?'rotate(0deg)':'rotate(180deg)';
+  if(icon)icon.style.transform=isOpen?'rotate(0deg)':'rotate(180deg)';
 }
-function copyPrompt(contentId, btn){
+function copyPrompt(contentId,btn){
   const text=document.getElementById(contentId).innerText;
   navigator.clipboard.writeText(text).then(()=>{
     btn.textContent='Copied!';
