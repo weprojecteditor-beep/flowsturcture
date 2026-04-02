@@ -258,8 +258,7 @@
     <div class="step-detail">
       <div class="detail-inner">
         <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Run Gemini prompt below for each persona: age range, health condition, daily pain, emotional driver, income level, platform habits, language style</li><li>Build a 1-page avatar card per persona in BM</li></ul></div></div>
-        <div class="sec"><div class="sec-label">Test it</div><div class="sec-body"><ul><li>Post 1 organic piece of content written for each avatar in Facebook Groups or WhatsApp communities where that persona lives</li><li>Measure: comments, shares, "saya pun macam ni" replies — these signal real resonance</li><li>Run this for 5–7 days before moving to Step 3</li></ul></div></div>
-        <div class="dec"><strong>Decision:</strong> If an avatar gets zero engagement → either the pain is wrong or the language is off. Rewrite and retest once. If still flat, deprioritise that persona and focus on the 2–3 that responded.</div>
+        <div class="sec"><div class="sec-label">After prompt</div><div class="sec-body">Once Gemini generates your avatar cards, review and validate them internally against your own product knowledge. No external organic testing needed — proceed directly to Step 3 with the generated avatars.</div></div>
         <div class="sec" style="margin-top:10px"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">2–3 validated avatars</span><span class="out-pill">Exact BM pain language</span></div></div>
         <div class="prompt-wrap">
           <button class="prompt-toggle" onclick="togglePrompt('p2')">
@@ -326,7 +325,7 @@
     </div>
     <div class="step-detail">
       <div class="detail-inner">
-        <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Run PDOCS Gemini prompt below per validated avatar</li><li>Mine Facebook Group comments and Shopee/Lazada reviews for real verbatim quotes in BM</li></ul></div></div>
+        <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Run PDOCS Gemini prompt below per validated avatar — one avatar at a time for best output quality</li></ul></div></div>
         <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Pain verbatim bank</span><span class="out-pill">Objection list</span><span class="out-pill">Dream outcome phrases</span></div></div>
         <div class="sec"><div class="sec-label">Then</div><div class="sec-body">Pain verbatim bank → Step 6 hooks + Step 13 ad copy. Objection list → Step 7b chatbot handling + Steps 9–10 CRM templates.</div></div>
         <div class="prompt-wrap">
@@ -511,7 +510,6 @@
     <div class="step-detail">
       <div class="detail-inner">
         <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Run Gemini prompt below: core offer + bonus stack + price anchoring + urgency mechanism</li><li>Define 3 package tiers (1 bottle / 2 bottle / 3+1 bottle) with value justification per tier</li><li>Write the offer in BM — the way the chatbot would present it in WhatsApp</li></ul></div></div>
-        <div class="sec"><div class="sec-label">Test it</div><div class="sec-body">Share the written offer (no product name) with 5–10 people matching your avatar. Ask: "Korang rasa tawaran ni berbaloi?" — use genuine community members, not family.</div></div>
         <div class="dec"><strong>Decision:</strong> If majority say "mahal" without asking what's included → the value stack is weak, not the price. Add a meaningful bonus rather than dropping the price.</div>
         <div class="sec" style="margin-top:10px"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">3-tier package</span><span class="out-pill">Offer script in BM</span><span class="out-pill">Urgency mechanism</span></div></div>
         <div class="prompt-wrap">
@@ -687,7 +685,6 @@
     </div>
     <div class="step-detail"><div class="detail-inner">
       <div class="sec"><div class="sec-label">Do</div><div class="sec-body"><ul><li>Map every step: greeting → condition qualify → educate → testimonial → price gate → close → order confirm</li><li>Build dual pricing gate: customer type (new/existing) + location — must clear BOTH before any price is shown</li><li>Write exact gate question wording — must not vary per conversation</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Edge cases</div><div class="sec-body"><ul><li>Voice note → "Maaf cik, boleh taip soalan cik? Iqa nak pastikan faham dengan betul"</li><li>Image/medical report → acknowledge, ask to describe in text</li><li>English → bot switches to English naturally</li><li>"Penipuan" / "nak report" → de-escalate, offer callback option</li><li>No reply 24h → trigger auto follow-up (Step 8)</li></ul></div></div>
       <div class="dec"><strong>Test before launch:</strong> Run the bot yourself through 10 different conversation paths manually. If any path hits a dead end or gives a wrong price → fix before ads go live.</div>
       <div class="sec" style="margin-top:10px"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">Full flow doc</span><span class="out-pill">Pricing gate logic</span><span class="out-pill">Edge case scripts</span></div></div>
       <div class="sec"><div class="sec-label">Note</div><div class="sec-body">Refer to the uploaded Iqa Handling Flow document as your structural reference for this step.</div></div>
@@ -704,9 +701,8 @@
       <div class="step-right"><span class="step-tag">WhatsApp</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Sequence</div><div class="sec-body"><ul><li><strong>Day 1</strong> (no reply after 3h): soft check-in — "Cik, ada soalan lagi ke?"</li><li><strong>Day 3</strong> (still no reply): new angle from Step 6 reserve bank</li><li><strong>Day 5:</strong> social proof angle — real result story in BM</li><li><strong>Day 7:</strong> final urgency — limited stock or price validity message</li><li><strong>After Day 7</strong> no response → tag "cold", move to long-term nurture pool</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Feed from</div><div class="sec-body">Reserve angle bank from Step 6 — each follow-up uses a different angle, never repeating the same hook.</div></div>
-      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">5-touchpoint sequence</span><span class="out-pill">Cold tag logic</span></div></div>
+      <div class="sec"><div class="sec-label">Sequence</div><div class="sec-body"><ul><li><strong>After 3h (no reply):</strong> AI auto follow-up — soft check-in, "Cik, ada soalan lagi ke?"</li><li><strong>After 24h (still no reply):</strong> AI auto follow-up — second touch using a different angle from Step 6 reserve bank</li><li>Beyond 24h — no further automated chasing. Lead stays in CRM pool for CRM nurture sequences (Steps 9–10)</li></ul></div></div>
+      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">2-touchpoint auto sequence</span><span class="out-pill">3hr + 24hr triggers</span></div></div>
     </div></div>
   </div>
 
@@ -891,11 +887,10 @@ After completing above, create 5 different personas and 5 different unique desir
       <div class="step-right"><span class="step-tag">Meta Ads</span><svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="step-detail"><div class="detail-inner">
-      <div class="sec"><div class="sec-label">Week 1–2</div><div class="sec-body"><ul><li>ABO campaign: 5 ad sets, 1 creative each, RM30–50/day per ad set</li><li>Audiences: interest-based, mapped to each avatar's condition and life stage</li><li>Objective: Lead (WhatsApp conversation started)</li><li>Do not touch campaign for at least 72 hours after launch — let algorithm learn</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Week 3</div><div class="sec-body"><ul><li>Identify winning 1–2 ad sets (lowest CPL, highest WA conversation quality)</li><li>Consolidate into CBO — let Meta distribute budget automatically</li><li>Pause underperforming ad sets (CPL above 2× average after RM150 spend)</li></ul></div></div>
-      <div class="sec"><div class="sec-label">Retargeting</div><div class="sec-body">Separate campaign: people who initiated WA conversation but did not purchase → proof-heavy creative + offer urgency copy.</div></div>
-      <div class="sec"><div class="sec-label">Scaling rule</div><div class="sec-body">Never increase budget more than 20% per 48 hours. Once CBO is stable → build Lookalike audience from confirmed deal customer list in CRM.</div></div>
-      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">ABO live</span><span class="out-pill">CBO ready Week 3</span><span class="out-pill">Retargeting layer</span></div></div>
+      <div class="sec"><div class="sec-label">Launch structure</div><div class="sec-body"><ul><li>1 CBO campaign only — 1 ad set with 5 creatives (mix of TOFU, MOFU, BOFU — mix images and videos)</li><li>Run for 2 days minimum before making any decision</li></ul></div></div>
+      <div class="sec"><div class="sec-label">If result is good after 2 days</div><div class="sec-body"><ul><li>Scale up campaign budget by 20%</li><li>Duplicate the ad set with keyword targeting — ideally 2–3 interest keywords per duplicated ad set</li><li>Create a new separate CBO campaign for the next round of testing</li></ul></div></div>
+      <div class="sec"><div class="sec-label">If result is not meeting standard after 2 days</div><div class="sec-body"><ul><li>Do not kill the campaign — add a new ad set inside the same CBO with 5 new creatives using different angles from the Step 6 reserve bank</li><li>Let both ad sets compete — Meta will naturally push budget to the better performer</li></ul></div></div>
+      <div class="sec"><div class="sec-label">Output</div><div class="out-pills"><span class="out-pill">1 CBO live</span><span class="out-pill">Scale or add new adset at Day 2</span><span class="out-pill">New testing campaign</span></div></div>
     </div></div>
   </div>
 
